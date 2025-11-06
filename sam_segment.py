@@ -6,10 +6,6 @@ import sys
 import os
 from ultralytics import SAM
 
-# Suggested Tagline
-
-# “Smart Object Segmentation and Visual Decomposition using SAM”
-# An adaptive segmentation system that intelligently identifies, separates, and analyzes objects in an image with creative visualization.
 
 class SAMSegmenter:
     def __init__(self, model_path='sam_b.pt'):
@@ -72,6 +68,7 @@ class SAMSegmenter:
         plt.tight_layout()
         plt.savefig(save_path, dpi=150, bbox_inches='tight')
         plt.close(fig)  
+
 
 
 
